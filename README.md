@@ -1,2 +1,3 @@
-# Groundwater-level-Prediction
-The Groundwater Level Prediction using Machine Learning project is a predictive analytics system designed to forecast groundwater levels based on historical data and environmental factors.
+# Ground-Water-Level-Analysis-and-Prediction
+In this project, we use logistic regression technique to predict the ground water level. The analysis files are
+the summary of the given csv file.
